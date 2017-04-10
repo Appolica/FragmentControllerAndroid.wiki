@@ -3,7 +3,7 @@ Each fragment that FragmentController works with, is represented by the Fragment
 * `Fragment getInstance()` - Called by FragmentController, to get an instance of the fragment you want to show, when it is adding it to the FragmentTransaction.
 * `String getTag()` - FragmentController wants to get the tag for your fragment, which will be used for tagging both the fragment when adding it to the FragmentManager and for tagging the back stack entry.
 
-One way to create a FragmentProvider for your fragment is by using FragmentProviderImpl class. You can use one of its two public consturctors:
+If you don't want to create an implementation of this interface, you can use FragmentProviderImpl class. Choose between one of its two public constructors.
 * `public FragmentProviderImpl(Class<? extends Fragment> frClass)` - Create a FragmentProvider for your fragment, by giving only its class object. The class name will be used as a tag.
 * `public FragmentProviderImpl(Class<? extends Fragment> frClass, String tag)` - Create a FragmentProvider for your fragment, by giving its class object and a tag.
 
