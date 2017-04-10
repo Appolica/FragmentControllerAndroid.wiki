@@ -11,6 +11,6 @@ FragmentController is actually a fragment that does all the magic. So as a fragm
 </FrameLayout>
 ```
 
-To instantiate the controller, you must use the `FragmentController#instance(FragmentProvider)` method. The fragment provider will represent the root fragment. Root fragment, that is the first fragment that will be shown when you add the controller to FragmentManager.<br>
+To instantiate the controller, you must use the `FragmentController#instance(FragmentProvider)` method. This method accepts a [FragmentProvider](https://github.com/Appolica/FragmentControllerAndroid/wiki/FragmentProvider) that represents the root fragment. Root fragment, that is the first fragment that will be shown when you add the controller to FragmentManager.<br>
 [See more](https://github.com/Appolica/FragmentControllerAndroid/wiki/FragmentProvider) about FragmentProvider.
 
