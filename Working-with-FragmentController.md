@@ -9,3 +9,20 @@ After you have [instantiated FragmentController](https://github.com/Appolica/Fra
 * `boolean popTo(FragmentProvider, boolean, boolean)` - Same as FragmentController#popToAsync(FragmentProvider, boolean, boolean) but performs the operation immediately, so there is no need of calling FragmentManager#executePendingTransactions() afterwards. Returns `true` if something was popped at all, `false` otherwise.
 * `void popToRootAsync()` - Pop all back stack entries except the root one.
 * `boolean popToRoot()` - Same as FragmentController#popToRootAsync() but performs the operation immediately, so there is no need of calling FragmentManager#executePendingTransactions() afterwards. Returns `true` if there was something to pop, `false` otherwise.
+
+## Examples
+### Obtaining FragmentController's instance:
+If you're in an Activity and you just added the FagmentController, then you already have its instance. But if you're in the root fragment you have to get the parent fragment and cast it ot FragmentController (as mentioned in he javadoc, FragmentController is also a fragment). In order to hide the ugly casting, we give you a handy util method:
+```java
+public class RootFragment extends Fragment {
+...
+    @Override
+    public void onViewCreated(View view, @Nullable Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+        ...
+        final FragmentController frController = FragmentUtil.getFragmentController(this);
+        ...
+    }
+...
+}
+```
