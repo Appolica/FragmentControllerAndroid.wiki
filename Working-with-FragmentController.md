@@ -28,6 +28,7 @@ public class RootFragment extends Fragment {
 ```
 
 ### Pushing a fragment
+FragmentController works with PushBodies. They wrap a single FragmentTransaction. For more information [click here](https://github.com/Appolica/FragmentControllerAndroid/wiki/PushBody)
 ```java
 // without animation
 frController.pushBody()
