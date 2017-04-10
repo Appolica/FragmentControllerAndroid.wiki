@@ -56,3 +56,13 @@ frController.pushBody()
                 .fragment(fragmentProvider)
                 .push();
 ```
+```java
+final PushBody pushBody =
+                FragmentUtil.getFragmentController(this).pushBody()
+                        .addToBackStack(true)
+                        .withAnimation(true)
+                        .fragment(fragmentProvider)
+                        .build();
+
+fragmentController.push(pushBody);
+```
