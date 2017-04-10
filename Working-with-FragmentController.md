@@ -12,7 +12,7 @@ After you have [instantiated FragmentController](https://github.com/Appolica/Fra
 
 ## Examples
 ### Obtaining FragmentController's instance:
-If you're in an Activity and you just added the FagmentController, then you already have its instance. But if you're in the root fragment you have to get the parent fragment and cast it ot FragmentController (as mentioned in he javadoc, FragmentController is also a fragment). In order to hide the ugly casting, we give you a handy util method:
+If you're in an Activity and you just added the FagmentController, then you already have its instance. But if you're in the root fragment of the controller you can get the parent fragment and cast it ot FragmentController (as mentioned in he javadoc, FragmentController is also a fragment). In order to hide the ugly casting, we give you a handy util method:
 ```java
 public class RootFragment extends Fragment {
 ...
@@ -25,4 +25,34 @@ public class RootFragment extends Fragment {
     }
 ...
 }
+```
+
+### Pushing a fragment
+```java
+// without animation
+frController.pushBody()
+                .addToBackStack(true)
+                .fragment(fragmentProvider)
+                .push();
+```
+```java
+// with default animation
+frController.pushBody()
+                .addToBackStack(true)
+                .withAnimation(true)
+                .fragment(fragmentProvider)
+                .push();
+```
+```java
+// with custom animation
+frController.pushBody()
+                .addToBackStack(true)
+                .customAnimation()
+                .enter(R.anim.slide_in_right)
+                .exit(R.anim.slide_out_left)
+                .popEnter(android.R.anim.slide_in_left)
+                .popExit(android.R.anim.slide_out_right)
+                .end()
+                .fragment(FragmentsType.TWO)
+                .push();
 ```
