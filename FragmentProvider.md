@@ -18,7 +18,7 @@ final FragmentProvider frProvider = FragmentProviderImpl(HomeFragment.class);
 final FragmentProvider frProvider = FragmentProviderImpl(HomeFragment.class, "HomeFragmentTag");
 ```
 ### Implementing FragmentProvider interface
-Another way to create a FragmentProvider would be, of course, to implement it by yourself. We're not going to show you how to implement an interface (we assume that you already know how to do that), but instead, we are going to show you a trick using enum:
+Another way to create a FragmentProvider would be, of course, to implement it by yourself. We're not going to show you how to implement an interface (we assume that you already know how to do that), but instead we are going to show you a trick using enum:
 
 ```java
 public enum FragmentProviders implements FragmentProvider {
