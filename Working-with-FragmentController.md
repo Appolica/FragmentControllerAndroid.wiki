@@ -53,6 +53,6 @@ frController.pushBody()
                 .popEnter(android.R.anim.slide_in_left)
                 .popExit(android.R.anim.slide_out_right)
                 .end()
-                .fragment(FragmentsType.TWO)
+                .fragment(fragmentProvider)
                 .push();
 ```
