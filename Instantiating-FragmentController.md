@@ -19,8 +19,8 @@ Suppose you're in activity:
 ```java
 @Override
 protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
     ...
-
     final FragmentController controller = FragmentController.instance(rootFragment);
     getSupportFragmentManager().beginTransaction()
                         .replace(R.id.container, controller, CONTROLLER_TAG)
