@@ -1,0 +1,1 @@
+As you already know, all fragments are added using a FragmentTransaction. PushBody is a wrapper object of such transaction.
