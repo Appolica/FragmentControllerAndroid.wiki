@@ -1,0 +1,1 @@
+After you have [instantiated FragmentController](https://github.com/Appolica/FragmentControllerAndroid/wiki/Instantiating-FragmentController) you're ready to go using it.
