@@ -57,3 +57,4 @@ public enum FragmentProviders implements FragmentProvider {
 FragmentProvider homeProvider = FragmentProviders.HOME;
 FragmentProvider searchProvider = FragmentProviders.SEARCH;
 ```
+Now you're good to go using [FragmentController](https://github.com/Appolica/FragmentControllerAndroid/wiki/Instantiating-FragmentController).
