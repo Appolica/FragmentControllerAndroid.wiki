@@ -32,7 +32,6 @@ In a child fragment of FragmentController:
 ...
 @Override
 public boolean onBackPressed() {
-
     final boolean popped = FragmentUtil.getFragmentController(this).pop(true);
     return popped;
 }
