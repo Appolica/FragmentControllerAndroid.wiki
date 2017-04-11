@@ -69,9 +69,28 @@ final PushBody pushBody =
 fragmentController.push(pushBody);
 ```
 ### Popping a fragment
+Popping the last entry:
 ```java
 frController.pop(true); // uses FragmentManager#popBackStackImmediate()
 ```
 ```java
 frController.popAsync(true); // uses FragmentManager#popBackStack()
+```
+Pop to a specific entry:
+```java
+frController.popTo("SerachFragment", false, true); // pop all entries till you get to the one with the given tag. 
+```
+```java
+frController.popTo("SerachFragment", true, true); // pop all entries till you get to the one with the given tag including itself. 
+```
+
+`FragmentController#popTo(String,boolean,boolean)` uses FragmentManager#popBackStackImmediate(String,int)
+`FragmentController#popToAsync(String,boolean,boolean)` uses FragmentManager#popBackStack(String,int)
+
+Pop to the root entry:
+```java
+`frController.popToRoot();` // calls FragmentManager#executePendingTransactions() afterwards.
+```
+```java
+`frController.popToRootAsync();` // doesn't call FragmentManager#executePendingTransactions()
 ```
