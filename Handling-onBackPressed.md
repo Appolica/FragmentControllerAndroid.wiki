@@ -14,24 +14,26 @@ Have in mind that `FragmentController#onBackPressed()` is actually an implementa
 ## Examples
 In activity:
 ```java
-    ...
-    @Override
-    public void onBackPressed() {
-        final FragmentController fragmentController =
-                (FragmentController) getSupportFragmentManager().findFragmentByTag(CONTROLLER_TAG);
+...
+@Override
+public void onBackPressed() {
+    final FragmentController fragmentController =
+            (FragmentController) getSupportFragmentManager().findFragmentByTag(CONTROLLER_TAG);
 
-        if (!fragmentController.onBackPressed()) {
-            super.onBackPressed();
-        }
+    if (!fragmentController.onBackPressed()) {
+        super.onBackPressed();
     }
-    ...
+}
+...
 ```
 
 In a child fragment of FragmentController:
 ```java
-    @Override
-    public boolean onBackPressed() {
-        final boolean popped = FragmentUtil.getFragmentController(this).pop(true);
-        return popped;
-    }
+@Override
+public boolean onBackPressed() {
+...
+    final boolean popped = FragmentUtil.getFragmentController(this).pop(true);
+    return popped;
+...
+}
 ```
