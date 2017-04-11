@@ -62,8 +62,16 @@ final PushBody pushBody =
                 FragmentUtil.getFragmentController(this).pushBody()
                         .addToBackStack(true)
                         .withAnimation(true)
+                        .immediate(true) // Fragment controller will call FragmentManager#executePendingTransactions()
                         .fragment(fragmentProvider)
                         .build();
 
 fragmentController.push(pushBody);
+```
+### Popping a fragment
+```java
+frController.pop(true); // uses FragmentManager#popBackStackImmediate()
+```
+```java
+frController.popAsync(true); // uses FragmentManager#popBackStack()
 ```
