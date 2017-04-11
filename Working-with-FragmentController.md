@@ -95,3 +95,5 @@ frController.popToRoot(); // calls FragmentManager#executePendingTransactions() 
 ```java
 frController.popToRootAsync(); // doesn't call FragmentManager#executePendingTransactions()
 ```
+
+*[Click here](https://github.com/Appolica/FragmentControllerAndroid/wiki/Disabling-pop-animations) to see how to disable the animations when you're popping a transaction that has one.*
