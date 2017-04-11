@@ -15,7 +15,14 @@ Set all properties for the FragmentTransaction by using this builder.
 
 ### TransitionAnimationBody
 This class holds the four animation ids for animating the fragments when executing the transaction for showing you fragment. The default animations in this class are:
-- enter - R.anim.slide_in_right
-- exit - R.anim.slide_out_left
-- popEnter - android.R.anim.slide_in_left
-- popExit - android.R.anim.slide_out_right
+- enter - sline in right
+- exit - slide out left
+- popEnter - slide in left
+- popExit - slide out right
+
+Methods:
+  * `TransitionAnimationBody enter(int)` - Set the resource id for your enter animation.
+  * `TransitionAnimationBody exit(int)` - Set the resource id for your exit animation.
+  * `TransitionAnimationBody popEnter(int)` - Set the resource id for your popEnter animation.
+  * `TransitionAnimationBody popExit(int)` - Set the resource id for your popExit animation.
+  * `PushBody.Builder end()` - Return back to building your PushBody.
