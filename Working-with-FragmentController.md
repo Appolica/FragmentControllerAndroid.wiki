@@ -85,7 +85,7 @@ frController.popTo("SerachFragment", true, true); // pop all entries till you ge
 ```
 
 `FragmentController#popTo(String,boolean,boolean)` uses `FragmentManager#popBackStackImmediate(String,int)`
-<br>
+<br><br>
 `FragmentController#popToAsync(String,boolean,boolean)` uses `FragmentManager#popBackStack(String,int)`
 
 Pop to the root entry:
