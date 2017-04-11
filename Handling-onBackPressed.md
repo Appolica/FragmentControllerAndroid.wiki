@@ -29,11 +29,12 @@ public void onBackPressed() {
 
 In a child fragment of FragmentController:
 ```java
+...
 @Override
 public boolean onBackPressed() {
-...
+
     final boolean popped = FragmentUtil.getFragmentController(this).pop(true);
     return popped;
-...
 }
+...
 ```
