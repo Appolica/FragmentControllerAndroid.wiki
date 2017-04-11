@@ -1,0 +1,1 @@
+You know the transaction that has been pushed to the back stack will stay the same and it will be executed when popping it. This means that if it has been pushed with an animation, it will be popped with such one. 
