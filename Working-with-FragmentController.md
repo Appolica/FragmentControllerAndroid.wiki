@@ -85,12 +85,13 @@ frController.popTo("SerachFragment", true, true); // pop all entries till you ge
 ```
 
 `FragmentController#popTo(String,boolean,boolean)` uses `FragmentManager#popBackStackImmediate(String,int)`
+<br>
 `FragmentController#popToAsync(String,boolean,boolean)` uses `FragmentManager#popBackStack(String,int)`
 
 Pop to the root entry:
 ```java
-`frController.popToRoot();` // calls FragmentManager#executePendingTransactions() afterwards.
+frController.popToRoot(); // calls FragmentManager#executePendingTransactions() afterwards.
 ```
 ```java
-`frController.popToRootAsync();` // doesn't call FragmentManager#executePendingTransactions()
+frController.popToRootAsync(); // doesn't call FragmentManager#executePendingTransactions()
 ```
