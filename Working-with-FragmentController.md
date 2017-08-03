@@ -12,7 +12,7 @@ After you have [instantiated FragmentController](https://github.com/Appolica/Fra
 
 ## Examples
 ### Obtaining FragmentController's instance:
-If you're in an Activity and you just added the FagmentController, then you already have its instance. But if you're in the root fragment of the controller you can get the parent fragment and cast it ot FragmentController (as mentioned in he javadoc, FragmentController is also a fragment). In order to hide the ugly casting, we give you a handy util method:
+If you're in an Activity and you just added the FagmentController, then you already have its instance. But if you're in the root fragment of the controller you can get the parent fragment and cast it ot FragmentController (as mentioned in the javadoc, FragmentController is also a fragment). In order to hide the ugly casting, we give you a handy util method:
 ```java
 public class RootFragment extends Fragment {
 ...
